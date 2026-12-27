@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HealthDroid</string>
+    <string name="widget_description">Healthchecks across your configured servers</string>
+    <string name="widget_refresh">Refresh checks</string>
+    <string name="widget_open">Open HealthDroid</string>
+    <string name="widget_empty">No checks yet. Open HealthDroid to configure a server.</string>
+    <string name="widget_just_now">Since less than a minute</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">Since %d minute</item>
+        <item quantity="other">Since %d minutes</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">Since %d hour</item>
+        <item quantity="other">Since %d hours</item>
+    </plurals>
+    <plurals name="widget_days_ago">
+        <item quantity="one">Since %d day</item>
+        <item quantity="other">Since %d days</item>
+    </plurals>
+</resources>
